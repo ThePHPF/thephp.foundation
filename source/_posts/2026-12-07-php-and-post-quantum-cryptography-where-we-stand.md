@@ -9,7 +9,7 @@ author:
   - the-php-foundation
 published_at: 07 December 2026
 ---
-Pressure to move to post-quantum cryptography (PQC) rose sharply with the NSA's advisory of December 2, which CISA and several large technology companies backed. Other language ecosystems have begun to publish where they stand. PHP runs a large part of the web, so the same question is rightly being asked of us.
+Pressure to move to post-quantum cryptography (PQC) rose sharply with the [NSA's advisory of December 2](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/), which CISA and [several large technology companies](https://blog.mozilla.org/en/mozilla/post-quantum-transition/) backed. Other language ecosystems, such as [Rust](https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/) and [Python](https://pyfound.blogspot.com/2026/11/psf-security-roadmap-2027.html), have begun to publish where they stand. PHP runs a large part of the web, so the same question is rightly being asked of us.
 
 The PHP Foundation is aware of the relevance of this topic and treats it as a priority. This post is a short status update.
 
