@@ -9,17 +9,21 @@ author:
   - the-php-foundation
 published_at: 07 December 2026
 ---
-Pressure to move to post-quantum cryptography (PQC) rose sharply with the [NSA's advisory of December 2](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/), which CISA and [several large technology companies](https://blog.mozilla.org/en/mozilla/post-quantum-transition/) backed. Other language ecosystems, such as [Rust](https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/) and [Python](https://pyfound.blogspot.com/2026/11/psf-security-roadmap-2027.html), have begun to publish where they stand. PHP runs a large part of the web, so the same question is rightly being asked of us.
+On December 2, the NSA published an [advisory](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) that made the move to post-quantum cryptography (PQC) much more urgent. CISA and [several large technology companies](https://blog.mozilla.org/en/mozilla/post-quantum-transition/) backed it. Other language ecosystems, such as [Rust](https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/) and [Python](https://pyfound.blogspot.com/2026/11/psf-security-roadmap-2027.html), have begun to publish where they stand. PHP runs a large part of the web, so it is only fair that we are asked the same question.
 
-The PHP Foundation is aware of the relevance of this topic and treats it as a priority. This post is a short status update.
+The PHP Foundation knows how much this matters and treats it as a priority. This post is a short status update.
 
 ## Where things stand today
 
-- **TLS key exchange:** On every currently supported PHP version, outgoing TLS connections through streams and the cURL extension negotiate the hybrid post-quantum group X25519MLKEM768 when PHP and libcurl are built against OpenSSL 3.5 or later. No change to PHP code is needed. The cURL extension can select the group but cannot yet report which one was negotiated. PHP's own TLS streams can do neither yet.
-- **Key encapsulation:** PHP 8.6 adds X-Wing and ML-KEM-768 to the Sodium extension. They are available only when PHP is built against libsodium 1.0.22 or later; builds linked against an older libsodium, such as the one Debian 13 ships, do not have them. The OpenSSL extension has no key encapsulation API yet.
-- **Signatures:** ML-DSA and SLH-DSA keys can be loaded, and used to sign and verify, with the OpenSSL extension on PHP 8.4 and later with OpenSSL 3.5 or later. Generating such keys from PHP is not yet possible, and the existing support is not as discoverable as it should be.
-- **Release and package signing:** Signatures on PHP releases and in the tooling around PHP use classical algorithms throughout. Changing them depends on standards and tools outside PHP and on formats with a long installed base, so this is where lead times are longest.
-- **php.net website:** The php.net websites served through the project's CDN, including the download hosts, negotiate hybrid key exchange.
+On every currently supported PHP version, outgoing TLS connections through streams and the cURL extension negotiate the hybrid post-quantum group X25519MLKEM768, as long as PHP and libcurl are built against OpenSSL 3.5 or later. You do not have to change any PHP code for this. The cURL extension can select the group but cannot yet report which one was negotiated, and PHP's own TLS streams can do neither.
+
+For key encapsulation, PHP 8.6 adds X-Wing and ML-KEM-768 to the Sodium extension. You only get them when PHP is built against libsodium 1.0.22 or later, so builds linked against an older libsodium do not have them. The OpenSSL extension has no key encapsulation API yet.
+
+Support for post-quantum signatures is partial. With the OpenSSL extension on PHP 8.4 and later, and OpenSSL 3.5 or later, you can load ML-DSA and SLH-DSA keys and use them to sign and verify. You cannot generate such keys from PHP yet, and the support that exists is harder to find than it should be.
+
+Signatures on PHP releases and in the tooling around PHP still use classical algorithms throughout. Changing them depends on standards and tools outside PHP and on formats with a long installed base, so this is where lead times are longest.
+
+As for php.net itself, the websites served through the project's CDN, including the download hosts, negotiate hybrid key exchange.
 
 ## What happens next
 
