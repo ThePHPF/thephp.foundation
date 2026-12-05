@@ -15,13 +15,13 @@ The PHP Foundation knows how much this matters and treats it as a priority. This
 
 ## Where things stand today
 
-On every currently supported PHP version, outgoing TLS connections through streams and the cURL extension negotiate the hybrid post-quantum group X25519MLKEM768, as long as PHP and libcurl are built against OpenSSL 3.5 or later. You do not have to change any PHP code for this. The cURL extension can select the group but cannot yet report which one was negotiated, and PHP's own TLS streams can do neither.
+On every currently supported PHP version, outgoing TLS connections through streams and the cURL extension negotiate the hybrid post-quantum group X25519MLKEM768, as long as PHP and libcurl are built against OpenSSL 3.5 or later. You do not have to change any PHP code for this. The cURL extension can select the group, while PHP's own TLS streams leave that choice to the OpenSSL configuration. Neither can yet report which group was negotiated.
 
 For key encapsulation, PHP 8.6 adds X-Wing and ML-KEM-768 to the Sodium extension. You only get them when PHP is built against libsodium 1.0.22 or later, so builds linked against an older libsodium do not have them. The OpenSSL extension has no key encapsulation API yet.
 
-Support for post-quantum signatures is partial. With the OpenSSL extension on PHP 8.4 and later, and OpenSSL 3.5 or later, you can load ML-DSA and SLH-DSA keys and use them to sign and verify. You cannot generate such keys from PHP yet, and the support that exists is harder to find than it should be.
+Support for post-quantum signatures is partial. With the OpenSSL extension on PHP 8.4 and later, and OpenSSL 3.5 or later, you can load ML-DSA and SLH-DSA keys and use them to sign and verify. You cannot generate such keys from PHP yet, inspecting them returns only basic details, and the support that exists is harder to find than it should be.
 
-Signatures on PHP releases and in the tooling around PHP still use classical algorithms throughout. Changing them depends on standards and tools outside PHP and on formats with a long installed base, so this is where lead times are longest.
+Signatures on PHP releases, on PHAR archives, and in the tooling around PHP still use classical algorithms throughout. Changing them depends on standards and tools outside PHP and on formats with a long installed base, so this is where lead times are longest.
 
 As for php.net itself, the websites served through the project's CDN, including the download hosts, negotiate hybrid key exchange.
 
