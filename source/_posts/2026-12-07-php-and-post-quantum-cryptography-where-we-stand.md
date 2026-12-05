@@ -23,4 +23,4 @@ The PHP Foundation is aware of the relevance of this topic and treats it as a pr
 
 ## What happens next
 
-We have a first inventory of where PHP and its core tooling rely on asymmetric cryptography, and we order the work by how long a change takes to reach users, not by a prediction of when today's algorithms will break. A more detailed post will follow soon. It will cover the language and its bundled extensions, the release process and project infrastructure, the tooling ecosystem, and guidance for people who build and operate PHP applications.
+We have a first inventory of where PHP and its core tooling rely on asymmetric cryptography. We will order the work by how long a change takes to reach users, as we cannot accurately predict when today's algorithms will break. A more detailed post will follow soon. It will cover the language and its bundled extensions, the release process and project infrastructure, the tooling ecosystem, and guidance for people who build and operate PHP applications.
