@@ -11,7 +11,7 @@ published_at: 07 December 2026
 ---
 Pressure to move to post-quantum cryptography (PQC) rose sharply with the NSA's advisory of December 2, which CISA and several large technology companies backed. Other language ecosystems have begun to publish where they stand. PHP runs a large part of the web, so the same question is rightly being asked of us.
 
-The PHP Foundation is aware of the relevance of this topic and treats it as a priority. This post is a short status update, not yet a roadmap.
+The PHP Foundation is aware of the relevance of this topic and treats it as a priority. This post is a short status update.
 
 ## Where things stand today
 
