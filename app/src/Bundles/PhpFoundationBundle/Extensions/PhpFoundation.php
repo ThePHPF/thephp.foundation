@@ -48,11 +48,6 @@ class PhpFoundation extends AbstractExtension
                     'image' => '/assets/sponsors/zend-by-perforce.png',
                 ],
                 [
-                    'name' => 'Tideways',
-                    'website' => 'https://tideways.com/',
-                    'image' => '/assets/sponsors/tideways.jpg',
-                ],
-                [
                     'name' => 'Symfony Corp',
                     'website' => 'https://symfony.com/',
                     'image' => '/assets/sponsors/symfony-corp.png',
@@ -109,6 +104,11 @@ class PhpFoundation extends AbstractExtension
                 ],
             ],
             'Gold' => [
+                [
+                    'name' => 'Tideways',
+                    'website' => 'https://tideways.com/',
+                    'image' => '/assets/sponsors/tideways.jpg',
+                ],
                 
                 [
                     'name' => 'GoDaddy.com',
