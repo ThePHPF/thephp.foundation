@@ -3,9 +3,35 @@
     <title><![CDATA[The PHP Foundation]]></title>
     <link href="https://thephp.foundation/atom.xml" rel="self"/>
     <link href="https://thephp.foundation/"/>
-    <updated>2026-12-07T00:54:14+00:00</updated>
+    <updated>2026-12-08T17:47:37+00:00</updated>
     <id>https://thephp.foundation/</id>
         <generator uri="http://sculpin.io/">Sculpin</generator>
+            <entry>
+            <title type="html"><![CDATA[PHP and Post-Quantum Cryptography: Where We Stand]]></title>
+            <link href="https://thephp.foundation/blog/2026/12/08/php-and-post-quantum-cryptography-where-we-stand/"/>
+            <updated>2026-12-08T00:00:00+00:00</updated>
+            <id>https://thephp.foundation/blog/2026/12/08/php-and-post-quantum-cryptography-where-we-stand/</id>
+            <content type="html"><![CDATA[<p>On December 2, the NSA published an <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">advisory</a> that made the move to post-quantum cryptography (PQC) much more urgent. CISA and <a href="https://blog.mozilla.org/en/mozilla/post-quantum-transition/">several large technology companies</a> backed it. Other language ecosystems, such as <a href="https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/">Rust</a> and <a href="https://pyfound.blogspot.com/2026/11/psf-security-roadmap-2027.html">Python</a>, have begun to publish where they stand. PHP runs a large part of the web, so it is only fair that we are asked the same question.</p>
+
+<p>The PHP Foundation knows how much this matters and treats it as a priority. This post is a short status update.</p>
+
+<h2 id="where-things-stand-today">Where things stand today</h2>
+
+<p>On every currently supported PHP version, outgoing TLS connections through streams and the cURL extension negotiate the hybrid post-quantum group X25519MLKEM768, as long as PHP and libcurl are built against OpenSSL 3.5 or later. You do not have to change any PHP code for this. The cURL extension can select the group, while PHP's own TLS streams leave that choice to the OpenSSL configuration. Neither can yet report which group was negotiated.</p>
+
+<p>For key encapsulation, PHP 8.6 adds X-Wing and ML-KEM-768 to the Sodium extension. You only get them when PHP is built against libsodium 1.0.22 or later, so builds linked against an older libsodium do not have them. The OpenSSL extension has no key encapsulation API yet.</p>
+
+<p>Support for post-quantum signatures is partial. With the OpenSSL extension on PHP 8.4 and later, and OpenSSL 3.5 or later, you can load ML-DSA and SLH-DSA keys and use them to sign and verify. You cannot generate such keys from PHP yet, inspecting them returns only basic details, and the support that exists is harder to find than it should be.</p>
+
+<p>Signatures on PHP releases, on PHAR archives, and in the tooling around PHP still use classical algorithms throughout. Changing them depends on standards and tools outside PHP and on formats with a long installed base, so this is where lead times are longest.</p>
+
+<p>As for php.net itself, the websites served through the project's CDN, including the download hosts, negotiate hybrid key exchange.</p>
+
+<h2 id="what-happens-next">What happens next</h2>
+
+<p>We have a first inventory of where PHP and its core tooling rely on asymmetric cryptography. We will order the work by how long a change takes to reach users, as we cannot accurately predict when today's algorithms will break. A more detailed post will follow soon. It will cover the language and its bundled extensions, the release process and project infrastructure, the tooling ecosystem, and guidance for people who build and operate PHP applications.</p>
+]]></content>
+        </entry>
             <entry>
             <title type="html"><![CDATA[Designed Once, Usable Everywhere: An Investment in PHP’s Standard Library]]></title>
             <link href="https://thephp.foundation/blog/2026/11/03/stdlib-investment/"/>
@@ -858,22 +884,6 @@ echo bcadd('0.1', '0.2', 1); // 0.3
 <p>Both BCMath and GMP are in active development. For example, PHP 8.6 adds two new functions to GMP: <code>gmp_prev_prime</code> and <code>gmp_powm_sec</code>. Those are useful functions! The PHP language is moving fast to make every PHP developer's life easier.</p>
 
 <p>The PHP language is alive forever, with all the passion, work and pure love our dear contributors put in. Thank you for reading and using PHP!</p>
-]]></content>
-        </entry>
-            <entry>
-            <title type="html"><![CDATA[Welcoming Daniel Scherzer to the Ecosystem Security Team]]></title>
-            <link href="https://thephp.foundation/blog/2026/09/09/welcome-daniel-scherzer/"/>
-            <updated>2026-09-09T00:00:00+00:00</updated>
-            <id>https://thephp.foundation/blog/2026/09/09/welcome-daniel-scherzer/</id>
-            <content type="html"><![CDATA[<p>When the Ecosystem Security Team was established with funding from the <a href="https://thephp.foundation/blog/2026/05/18/announcing-ecosystem-security-team/">Alpha-Omega “Security Engineer in Residence” grant</a>, its mission was to improve the security of all aspects of the PHP ecosystem. Under the leadership of Volker Dusch, the team has <a href="https://thephp.foundation/blog/2026/06/23/one-month-of-ecosystem-security-engineering/">accomplished many things</a>.</p>
-
-<p>As predicted, the increasing popularity of AI tools has brought an influx of security reports and PRs from the community to php-src itself. The triaging, reviewing, and handling of issues that do not fall within PHP’s definition of a <a href="https://github.com/php/php-src/blob/master/SECURITY.md">“security vulnerability,”</a> but that do improve the quality of PHP are tasks that are time-consuming for both php-src maintainers and for Volker and the team. Even if these are not security issues, they are useful hardening work and impactful nonetheless. These fixes also prevent future reports that would generate increased workload for the team.</p>
-
-<p><img src="/assets/post-images/2026/daniel-scherzer/daniel-scherzer.jpg" width="300" alt="headshot of daniel scherzer" class="mb-4 sm:mr-4 sm:float-left"/>To help manage this influx, the PHP Foundation is happy to add <a href="https://scherzer.dev/">Daniel Scherzer</a> to the Ecosystem Security Team on a short-term basis, as part of the aforementioned Alpha-Omega grant. Daniel will be working on this body of outstanding issues that harden PHP but that do not qualify as security vulnerabilities.</p>
-
-<p>Daniel got his start in open-source software by contributing to PHP, where he currently serves as the maintainer of the Reflection extension, as a release manager for PHP 8.5, and as the veteran release manager for PHP 8.6. Daniel will be a huge asset not only to the Ecosystem Security Team but also to the PHP community, through his work on hardening PHP itself.</p>
-
-<p>Welcome, Daniel!</p>
 ]]></content>
         </entry>
     </feed>
