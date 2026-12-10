@@ -171,13 +171,13 @@ $formatter = new IntlRelativeDateTimeFormatter(
     numberFormatter: $numberFormatter,
 );
 
-echo $formatter->formatNumeric(1.5, IntlRelativeDateTimeFormatterUnit::Hour), "\n";    // in 1.5 hours
+echo $formatter->formatNumeric(1.5, IntlRelativeDateTimeFormatterUnit::Hour), "\n";  // in 1.5 hours
 
 $numberFormatter->setAttribute(NumberFormatter::FRACTION_DIGITS, 2);
 
-echo $formatter->formatNumeric(1.5, IntlRelativeDateTimeFormatterUnit::Hour), "\n";    // in 1.50 hours
+echo $formatter->formatNumeric(1.5, IntlRelativeDateTimeFormatterUnit::Hour), "\n";  // in 1.50 hours
 
-echo $formatter->format(3, IntlRelativeDateTimeFormatterUnit::Day), "\n";              // in 3.00 days
+echo $formatter->format(3, IntlRelativeDateTimeFormatterUnit::Day), "\n";            // in 3.00 days
 ```
 
 ## format()
