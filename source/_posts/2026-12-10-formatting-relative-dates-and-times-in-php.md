@@ -1,5 +1,5 @@
 ---
-title: "New Relative Date and Time Formatting in PHP 8.7"
+title: "“Yesterday” in Any Language? Formatting Relative Dates and Times in PHP 8.7"
 description: "How to use IntlRelativeDateTimeFormatter to display relative dates and times in a user's locale."
 layout: post
 tags:
