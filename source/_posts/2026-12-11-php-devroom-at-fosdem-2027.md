@@ -1,14 +1,14 @@
 ---
-title: "PHP Devroom at FOSDEM on January 31, 2027"
+title: "PHP Devroom at FOSDEM for the First Time Since 2019"
 description: "A short announcement about the PHP devroom at FOSDEM, with a link to the schedule."
 layout: post
 tags:
-    - events
+  - events
 author:
   - elizabeth-barron
 published_at: 11 December 2026
 ---
-It's been a while since there has been a dedicated devroom for PHP at FOSDEM, so we're glad to be back! Given the events of 2026, and with open source security in the spotlight more than ever, we decided to build a schedule around this theme and invite expert speakers to share knowledge and connect with the community.
+It's been a while since there has been a dedicated devroom for PHP at FOSDEM, so we're very glad to be back! Given the events of 2026, and with open source security in the spotlight more than ever, we decided to build a schedule around this theme and invite expert speakers to share knowledge and connect with the community.
 
 The event details for the PHP devroom are:
 
