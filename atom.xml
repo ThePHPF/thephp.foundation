@@ -3,9 +3,36 @@
     <title><![CDATA[The PHP Foundation]]></title>
     <link href="https://thephp.foundation/atom.xml" rel="self"/>
     <link href="https://thephp.foundation/"/>
-    <updated>2026-12-11T17:24:41+00:00</updated>
+    <updated>2026-12-14T13:29:07+00:00</updated>
     <id>https://thephp.foundation/</id>
         <generator uri="http://sculpin.io/">Sculpin</generator>
+            <entry>
+            <title type="html"><![CDATA[The State of PHP 2026 Survey Results are In]]></title>
+            <link href="https://thephp.foundation/blog/2026/12/14/the-state-of-php-2026-results-are-in/"/>
+            <updated>2026-12-14T00:00:00+00:00</updated>
+            <id>https://thephp.foundation/blog/2026/12/14/the-state-of-php-2026-results-are-in/</id>
+            <content type="html"><![CDATA[<p>The PHP Foundation exists to support, advance, and develop the PHP language. Doing that well starts with knowing how people use PHP, what their pain points are, and what they need from it.</p>
+
+<p>Earlier this year, we launched the State of PHP 2026 survey together with <a href="https://www.jetbrains.com/phpstorm/">JetBrains</a>. The community <a href="https://thephp.foundation/blog/2026/04/22/announcing-plans-for-a-php-ecosystem-survey/">helped shape the survey questionnaire too</a>. Between June and October 2026, around 6,500 respondents took part in it, telling us about their experience, tooling, and how they want the language to evolve.</p>
+
+<p>Today we're publishing the results: <a href="https://jb.gg/phpf-state-of-php-2026">The State of PHP 2026 Report</a>. It's the first edition, and we hope it becomes a yearly snapshot of our ecosystem. Having consistent year over year data sets available enables us to monitor trends in the industry more closely and accurately.</p>
+
+<p>Interesting pieces of data that stood out to us include:</p>
+
+<ul>
+<li><strong>Our community is aging.</strong> The report shows that 73% of respondents have been using PHP for more than 7 years and only 20% are under the age of 30. The data shows just how dire our situation is for the long-term viability of the language. No new users means current users will age out and PHP's user base will simply vanish.</li>
+<li><strong>AI models need increasing access to quality PHP docs and code.</strong> The majority of respondents are using AI tools to stay up-to-date with PHP, and look to them to help solve PHP problems. This means that the quality of the decisions made by PHP developers, and the information they receive to further their understanding of the way the code works is dependent on the quality of the models being used, which is dependent on the information used to train the models. We as a community need to consider AI as another audience when we create code or content, while keeping this in mind.</li>
+<li><strong>Women and non-binary developers are embarrassingly underrepresented in our community</strong>. 94% of respondents to this survey identified as male. So here we are, in 2026, after decades of work has been done to diversify open source communities, we have been left behind. We as a community have to do better.</li>
+<li><strong>PHP is still the choice for small teams and small-medium sized companies.</strong> Most of the respondents (72%) work in companies of 2-500 and 91% are working on teams of 1-12. It means that upgrading (especially with security releases) has to be easy and painless, the capacity for community contributions of code or funding is limited, industry burnout is a huge risk, and we have to work harder to connect with each other in the community.</li>
+</ul>
+
+<p><a href="https://jb.gg/phpf-state-of-php-2026" class="button-link">Read the Report</a></p>
+
+<p>The anonymized dataset is published with the report, so anyone can check the numbers or run their own analysis. We look forward to seeing what you all do with the data. If you decide to post anything publicly, let us know!</p>
+
+<p>Thank you to everyone who suggested questions, filled in the survey, and shared it with others. This report exists because of you.</p>
+]]></content>
+        </entry>
             <entry>
             <title type="html"><![CDATA[PHP Devroom at FOSDEM for the First Time Since 2019]]></title>
             <link href="https://thephp.foundation/blog/2026/12/11/php-devroom-at-fosdem-2027/"/>
@@ -640,35 +667,6 @@ itself will be paid back multiple times in improved developer experience.</li>
 <p>The PHP Foundation is grateful for bunny.net's support!</p>
 
 <p>Learn more about bunny.net: <a href="https://bunny.net">https://bunny.net</a></p>
-]]></content>
-        </entry>
-            <entry>
-            <title type="html"><![CDATA[Kicking Off the Community Events Coalition Special Interest Group]]></title>
-            <link href="https://thephp.foundation/blog/2026/09/28/kicking-off-the-community-events-coalition-sig/"/>
-            <updated>2026-09-28T00:00:00+00:00</updated>
-            <id>https://thephp.foundation/blog/2026/09/28/kicking-off-the-community-events-coalition-sig/</id>
-            <content type="html"><![CDATA[<p>Community events are the lifeblood of the PHP ecosystem. They're where people come to learn from each other, meet new people, expand their professional networks, build things together, strengthen friendships, sharpen their public speaking skills, and experience the power of belonging to a community. Most importantly, <strong>community events are where we build trust with each other</strong>.</p>
-
-<p>Trust has never been more important than it is today. It's always been a challenge in our industry, because so much of our work is done with people we've never met in person. Trust takes a long time to build, and it's the most valuable commodity we have. Without trust, there is no collaboration, and there is no open source. AI may make us faster or more productive at writing code, but it also makes it harder to trust the person (or non-person) on the other end of that username. In that way, AI actually slows us down. As AI adoption grows, <strong>trusting each other will only become more challenging</strong>.</p>
-
-<p>We counteract this growing trust problem through events, whether in person, hybrid, or online. We cannot allow these events to fade away. If we do, it will be the downfall of our industry.</p>
-
-<p>That's why I'm happy to announce that we're launching our third Special Interest Group, in line with the <a href="https://thephp.foundation/blog/2026/06/11/integrating-community-feedback-into-foundation-strategy-part2/">Strategy Document</a> we published earlier this year. Meet the <strong>Community Events Coalition SIG</strong>, a group dedicated to connecting community event leaders and organizers so they can tackle their shared challenges together.</p>
-
-<p>During my listening tour in March and April, I spoke with many event organizers, and several themes came up again and again. Challenges facing our user group leaders, meetup hosts, and conference organizers include:</p>
-
-<ul>
-<li>Decreasing attendance</li>
-<li>Rising costs for things like food and venue space</li>
-<li>Lack of sponsors</li>
-<li>Difficulty finding speakers</li>
-</ul>
-
-<p>This isn't an exhaustive list, but the group's goal is to find ways to solve these challenges together and share lessons learned across communities. We also see this group as a resource for anyone interested in starting a local user group or conference in their area.</p>
-
-<p>The kick-off meeting for this SIG will be on <strong>Wednesday, October 28, 2026, at 13:00 UTC</strong>. As with our other SIGs, if you're interested in joining, please complete this <a href="https://docs.google.com/forms/d/e/1FAIpQLSebw6h2OE-yvkUUkZsvPmYaix8WxHgmeFsZB16mi83-cAKFFA/viewform?usp=header">SIG Interest Form</a>, and we'll make sure you have the details before the meeting.</p>
-
-<p>Please join us if you're a user group leader, meetup host, or conference organizer, or if you simply want to help keep this crucial part of our ecosystem thriving.</p>
 ]]></content>
         </entry>
     </feed>
