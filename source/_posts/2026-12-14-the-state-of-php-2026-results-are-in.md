@@ -1,12 +1,12 @@
 ---
 title: "The State of PHP 2026 Survey Results are In"
-description: "An announcement of the survey results with a link to the data"
+description: "An announcement of the survey results and a few observations from the PHP Foundation, with a link to the data."
 layout: post
 tags:
     - survey
 author:
   - elizabeth-barron
-published_at: 10 December 2026
+published_at: 14 December 2026
 ---
 The PHP Foundation exists to support, advance, and develop the PHP language. Doing that well starts with knowing how people use PHP, what their pain points are, and what they need from it. 
 
@@ -23,6 +23,6 @@ Interesting pieces of data that stood out to us include:
 
 <a href="https://jb.gg/phpf-state-of-php-2026" class="button-link">Read the Report</a>
 
-The anonymized dataset is published with the report, so anyone can check the numbers or run their own analysis. We look forward to seeing what you all do with the data.
+The anonymized dataset is published with the report, so anyone can check the numbers or run their own analysis. We look forward to seeing what you all do with the data. If you decide to post anything publicly, let us know!
 
 Thank you to everyone who suggested questions, filled in the survey, and shared it with others. This report exists because of you.
