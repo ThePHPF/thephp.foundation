@@ -70,7 +70,7 @@ Sebastian Bergmann is the creator and maintainer of PHPUnit. On the team, he is 
 
 ### Volker Dusch
 
-Volker will continue his SEiR work in a reduced capacity, supporting the team with his build up learnings, processes, and build up ecosystem connections. His focus will be on
+Volker will continue his SEiR work in a reduced capacity, supporting the team through his built-up ecosystem connections while sharing learnings and refining established processes. His focus will be on ensuring continuity and helping with collaborations with other SEiRs, distributions, security vendors, companies, and projects in the PHP space.
 
 ### Daniel Scherzer
 
