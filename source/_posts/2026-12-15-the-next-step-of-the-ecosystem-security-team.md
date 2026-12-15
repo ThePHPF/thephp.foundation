@@ -6,7 +6,7 @@ tags:
     - security
 author:
   - alexandre-daubois
-published_at: 14 December 2026
+published_at: 15 December 2026
 ---
 
 This May, we announced the creation of the [Ecosystem Security Team](https://thephp.foundation/blog/2026/05/18/announcing-ecosystem-security-team/), funded by Alpha-Omega. Six months later, the team is expanding and undergoing a restructuring: I am very pleased to take on the role of Security Engineer in Residence (SEiR), and to lead the team for the next six months, following the tremendous work done by Volker Dusch.
