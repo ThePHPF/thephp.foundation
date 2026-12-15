@@ -48,6 +48,11 @@ class PhpFoundation extends AbstractExtension
                     'image' => '/assets/sponsors/zend-by-perforce.png',
                 ],
                 [
+                    'name' => 'Shopware',
+                    'website' => 'https://www.shopware.com/en/',
+                    'image' => '/assets/sponsors/shopware.svg',
+                ],
+                [
                     'name' => 'Symfony Corp',
                     'website' => 'https://symfony.com/',
                     'image' => '/assets/sponsors/symfony-corp.png',
@@ -155,10 +160,6 @@ class PhpFoundation extends AbstractExtension
                 [
                     'name' => 'Acquia',
                     'website' => 'https://www.acquia.com/',
-                ],
-                [
-                    'name' => 'shopware AG',
-                    'website' => 'https://www.shopware.com/en/',
                 ],
                 [
                     'name' => 'OP.GG',
