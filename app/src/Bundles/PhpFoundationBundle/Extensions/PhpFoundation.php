@@ -53,6 +53,11 @@ class PhpFoundation extends AbstractExtension
                     'image' => '/assets/sponsors/symfony-corp.png',
                 ],
                 [
+                    'name' => 'Human Made',
+                    'website' => 'https://humanmade.com/',
+                    'image' => '/assets/sponsors/human-made.svg',
+                ],
+                [
                     'name' => 'Mercari Inc.',
                     'website' => 'https://about.mercari.com/',
                     'image' => '/assets/sponsors/mercari.png',
