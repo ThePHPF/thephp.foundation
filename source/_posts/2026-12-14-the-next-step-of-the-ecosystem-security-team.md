@@ -74,7 +74,7 @@ Volker will continue his SEiR work in a reduced capacity, supporting the team wi
 
 ### Daniel Scherzer
 
-Todo
+Daniel Scherzer is a PHP core developer, the maintainer of the built-in Reflection extension, a rookie release manager for PHP 8.5, and the veteran release manager for PHP 8.6. Outside of PHP-related projects, he is a member of the Rust Project, and contributes to a number of other open source projects. Daniel will be ramping up his contributions to the Ecosystem Security Team, working primarily with the PHP security team to triage and handle incoming reports as well as assisting with the tooling and other utilities necessary for team success.
 
 ### Nils Adermann
 
