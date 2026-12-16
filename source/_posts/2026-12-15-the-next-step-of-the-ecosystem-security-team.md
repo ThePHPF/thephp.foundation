@@ -11,7 +11,7 @@ published_at: 15 December 2026
 
 This May, we announced the creation of the [Ecosystem Security Team](https://thephp.foundation/blog/2026/05/18/announcing-ecosystem-security-team/), funded by Alpha-Omega. Six months later, the team is expanding and undergoing a restructuring: I am very pleased to take on the role of Security Engineer in Residence (SEiR), and to lead the team for the next six months, following the tremendous work done by Volker Dusch.
 
-<img src="/assets/post-images/2026/ecosystem-security/alexandre-daubois.jpg" width="300" alt="headshot of alexandre daubois" class="mb-4 sm:mr-4 sm:float-left"/>
+<img src="/assets/post-images/2026/ecosystem-security/alexandre-daubois.jpg" width="300" alt="headshot of alexandre daubois" class="mb-4 sm:ml-4 sm:float-right"/>
 
 My name is Alexandre Daubois. I'm a php-src contributor and part of its security team, a member of the Symfony core team, and one of the maintainers of FrankenPHP. I've been working for several months on triaging and fixing vulnerabilities in php-src.
 
