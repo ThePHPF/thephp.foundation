@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title><![CDATA[The PHP Foundation]]></title><description><![CDATA[Supporting, Advancing, and Developing the PHP Language]]></description><updated>2026-12-14T13:29:07+00:00</updated><entry><author><name>Alexandre Daubois</name><uri>https://www.linkedin.com/in/alexandre-daubois/?locale=en</uri></author><title type="html"><![CDATA[How the PHP Security Team Handles Your Reports]]></title><content type="html"><![CDATA[<p>If you've ever sent a security report to PHP and then refreshed the advisory page every morning for three weeks, hi, this one's for you, and yes, we read it. PHP runs a large share of the web, so keeping it secure and staying responsive matters far beyond this project, and we take that seriously. There is a small group of volunteers and PHP Foundation contractors doing its best to handle security for PHP core with the limited time and resources available, and this post will show how we are going about it. Considering the significance of PHP's security to many businesses, committing financial resources to The PHP Foundation enables us to help keep companies safe and adequately respond to threats. Without this financial support, we all face an increasingly greater risk of exploits, so we encourage you to partner with us through <a href="https://opencollective.com/phpfoundation">sponsorship</a>.</p>
+<feed xmlns="http://www.w3.org/2005/Atom"><title><![CDATA[The PHP Foundation]]></title><description><![CDATA[Supporting, Advancing, and Developing the PHP Language]]></description><updated>2026-12-17T21:22:16+00:00</updated><entry><author><name>Alexandre Daubois</name><uri>https://www.linkedin.com/in/alexandre-daubois/?locale=en</uri></author><title type="html"><![CDATA[How the PHP Security Team Handles Your Reports]]></title><content type="html"><![CDATA[<p>If you've ever sent a security report to PHP and then refreshed the advisory page every morning for three weeks, hi, this one's for you, and yes, we read it. PHP runs a large share of the web, so keeping it secure and staying responsive matters far beyond this project, and we take that seriously. There is a small group of volunteers and PHP Foundation contractors doing its best to handle security for PHP core with the limited time and resources available, and this post will show how we are going about it. Considering the significance of PHP's security to many businesses, committing financial resources to The PHP Foundation enables us to help keep companies safe and adequately respond to threats. Without this financial support, we all face an increasingly greater risk of exploits, so we encourage you to partner with us through <a href="https://opencollective.com/phpfoundation">sponsorship</a>.</p>
 
 <h2 id="who%27s-on-the-other-end">Who's on the other end</h2>
 
@@ -40,4 +40,78 @@
 <h2 id="that%27s-it-from-us">That's it from us</h2>
 
 <p>Please fund our security work through a <a href="https://thephp.foundation/donate/">PHP Foundation sponsorship</a>. We'll keep shipping fixes and advisories, with volunteers and Foundation-funded developers working side by side. If you've found something, send it our way and one of us will read it. And if you already did, please bear with us. We'll get back to you soon!</p>
-]]></content><link href="https://thephp.foundation/blog/2026/10/14/how-the-php-security-team-handles-your-reports/"/><id>https://thephp.foundation/blog/2026/10/14/how-the-php-security-team-handles-your-reports/</id><updated>Wed, 14 Oct 2026 00:00:00 +0000</updated></entry></feed>
+]]></content><link href="https://thephp.foundation/blog/2026/10/14/how-the-php-security-team-handles-your-reports/"/><id>https://thephp.foundation/blog/2026/10/14/how-the-php-security-team-handles-your-reports/</id><updated>Wed, 14 Oct 2026 00:00:00 +0000</updated></entry><entry><author><name>Alexandre Daubois</name><uri>https://www.linkedin.com/in/alexandre-daubois/?locale=en</uri></author><title type="html"><![CDATA[The Next Step of the Ecosystem Security Team]]></title><content type="html"><![CDATA[<p>This May, we announced the creation of the <a href="https://thephp.foundation/blog/2026/05/18/announcing-ecosystem-security-team/">Ecosystem Security Team</a>, funded by Alpha-Omega. Six months later, the team is expanding and undergoing a restructuring: I am very pleased to take on the role of Security Engineer in Residence (SEiR), and to lead the team for the next six months, following the tremendous work done by Volker Dusch.</p>
+
+<p><img src="/assets/post-images/2026/ecosystem-security/alexandre-daubois.jpg" width="300" alt="headshot of alexandre daubois" class="mb-4 sm:ml-4 sm:float-right"/></p>
+
+<p>My name is Alexandre Daubois. I'm a php-src contributor and part of its security team, a member of the Symfony core team, and one of the maintainers of FrankenPHP. I've been working for several months on triaging and fixing vulnerabilities in php-src.</p>
+
+<p>Volker was the team's first lead when the <a href="https://thephp.foundation/blog/2026/05/18/announcing-ecosystem-security-team/">Ecosystem Security Team was launched</a> and laid its foundation. He remains a part-time member of the team. His meticulous work during the past few months is the reason we are now able to take this initiative further.</p>
+
+<h2 id="what-we-learned-during-these-last-6-months">What we learned during these last 6 months</h2>
+
+<p>In May, the team began to observe that the number of vulnerability reports sent to open-source projects with AI tools was growing dramatically, and would soon require major changes to dealing with them. This suspicion was soon confirmed and became an issue sooner than expected: Some reports are of high quality and useful, but many are duplicates, false positives, or rough analyses, and each report takes up time for maintainers who are volunteers the vast majority of the time. Regardless of whether a report was generated by AI or a human, human intervention is required to handle every report that comes in.</p>
+
+<p>So we started with the most practical step: triage. On php-src, the triage of security advisories is now handled by <a href="https://github.com/php/tamis">Tamis</a>, an automated triage harness that’s in production and is used daily by the PHP security team. It helps assess reports, identify duplicates, and prepare the work for human reviewers, who retain the final decision-making authority. This tool will continue to evolve, and we’ll share more details with you very soon.</p>
+
+<p>We have contributed to tools used across the entire open source community, particularly <a href="https://github.com/alpha-omega-security/scrutineer">Scrutineer</a> and <a href="https://github.com/alpha-omega-security/harness">Harness</a>, led by <a href="https://alpha-omega.dev">Alpha-Omega</a>. I am fortunate to be involved in maintaining these initiatives, and some of what we’ve built for Tamis has already been integrated into these projects, too. All of these projects benefit from one another.</p>
+
+<p>The main lesson from these past six months is simple: the volume won’t decrease as much as we might have hoped, and we need to scale up.</p>
+
+<h2 id="our-vision%3A-to-adapt-quickly-and-decisively">Our vision: to adapt quickly and decisively</h2>
+
+<p>Our approach can be summed up in one sentence: we want to adapt quickly and decisively to the new challenges that AI poses to the PHP ecosystem, and to open source in general.</p>
+
+<p>AI has changed the rules on both sides. It allows anyone to generate reports on a massive scale. It also allows attackers to find vulnerabilities faster than ever before in code that no one has reviewed in years. Pretending that nothing has changed would be the worst option.</p>
+
+<p>So we’re making a clear choice: AI must also become a tool for defenders. It should sort data faster, eliminate duplicates, analyze information, and suggest corrections so that human time can be spent where it really matters. Humans remain responsible for every decision, and the tools are there to help them keep up.</p>
+
+<h2 id="our-priorities-for-the-next-6-months">Our priorities for the next 6 months</h2>
+
+<p>Two projects will shape our work between now and June:</p>
+
+<ol>
+<li>The PHP runtime is only part of the attack surface, and a PHP application relies on dozens or hundreds of libraries, frameworks, and tools, some of which are maintained by just one or two people, if at all. In recent months, vulnerabilities like PHP2Shell have taken up all of the team’s bandwidth, and we now have the capacity to handle an incident of this magnitude while also protecting the rest of the PHP ecosystem.</li>
+<li>We want to build tools that can be reused by PHP maintainers who want to analyze their own code, as well as by other open source ecosystems facing the same challenges. Tamis is already not specific to PHP, and we will continue to contribute upstream to the Alpha-Omega tools rather than reinventing the wheel on our own.</li>
+</ol>
+
+<p>The goal is not to replace the maintainers, but to free up their time and provide them with reliable, curated, and actionable reports.</p>
+
+<h2 id="how-to-get-involved">How to get involved</h2>
+
+<p>Ecosystem security isn’t achieved behind closed doors: there are three simple ways you can help us:</p>
+
+<ul>
+<li>Do you maintain a widely used PHP library and would like us to take a closer look at it? Let us know.</li>
+<li>This work exists because companies and individuals fund the Foundation. If your business relies on PHP, <a href="https://thephp.foundation/sponsor/">becoming a sponsor</a> is the most direct way to contribute.</li>
+<li>For questions, ideas, feedback, or just to chat: <a href="&#x6d;&#x61;&#105;&#108;&#116;&#111;&#x3a;&#x61;&#x6c;&#101;&#120;&#97;n&#x64;&#x72;&#x65;&#64;&#116;&#104;&#x65;&#x70;&#x68;&#112;&#46;&#102;&#111;&#x75;&#x6e;&#x64;&#97;&#116;&#105;o&#x6e;">alexandre@thephp.foundation</a>. You can also find me on <a href="https://x.com/alexdaubois">X</a>, <a href="https://github.com/alexandre-daubois">GitHub</a> and <a href="https://www.linkedin.com/in/alexandre-daubois/">LinkedIn</a>. I'm also present on the <a href="https://discord.com/invite/php-community-356354025865740288">PHP Community Discord</a>.</li>
+</ul>
+
+<h2 id="meet-the-team">Meet the team</h2>
+
+<p>We have newcomers in this team, namely Sebastian and Matteo. They’ll both help us sustain the load we’re facing and their help is more than welcomed. Volker and I remain points of contact for <a href="https://www.seirs.dev/ecosystems/php.html">Alpha-Omega SEiRs for the PHP ecosystem</a>. Here are the members of the next, extended Ecosystem Security Team:</p>
+
+<h3 id="alexandre-daubois">Alexandre Daubois</h3>
+
+<p>I'm a php-src contributor and member of its core security team, a Symfony core team member, and a maintainer of FrankenPHP. As Security Engineer in Residence, I will be driving the vision of the Ecosystem Security Team for the next six months.</p>
+
+<h3 id="matteo-beccati">Matteo Beccati</h3>
+
+<p>Matteo Beccati is a long-time contributor to the PHP ecosystem, the lead developer of Revive Adserver, a php-src contributor and PHP 8.6 release manager. He brings to the Ecosystem Security Team over two decades of hands-on experience in handling vulnerability reports and delivering security fixes for open-source PHP applications, helping fellow maintainers improve the security of their projects.</p>
+
+<h3 id="sebastian-bergmann">Sebastian Bergmann</h3>
+
+<p>Sebastian Bergmann is the creator and maintainer of PHPUnit. On the team, he is responsible for writing and communication: he turns the team's findings into practical security advice for maintainers and users of PHP libraries, frameworks, and tools, and helps them put that advice into practice. He also works on fuzzing.</p>
+
+<h3 id="volker-dusch">Volker Dusch</h3>
+
+<p>Volker will continue his SEiR work in a reduced capacity, supporting the team through his built-up ecosystem connections while sharing learnings and refining established processes. His focus will be on ensuring continuity and helping with collaborations with other SEiRs, distributions, security vendors, companies, and projects in the PHP space.</p>
+
+<h3 id="daniel-scherzer">Daniel Scherzer</h3>
+
+<p>Daniel Scherzer is a PHP core developer, the maintainer of the built-in Reflection extension, a rookie release manager for PHP 8.5, and the veteran release manager for PHP 8.6. Outside of PHP-related projects, he is a member of the Rust Project, and contributes to a number of other open source projects. Daniel will be ramping up his contributions to the Ecosystem Security Team, working primarily with the PHP security team to triage and handle incoming reports as well as assisting with the tooling and other utilities necessary for team success.</p>
+
+<h3 id="nils-adermann">Nils Adermann</h3>
+
+<p>Nils created Composer and Packagist and is a member of the PHP Foundation board. As a volunteer on the team, he provides assistance to the PHP packaging ecosystem: Packagist.org data helps inform criticality of PHP libraries for PHP applications, and its supply chain protections, such as malware blocking and the transparency log, limit damage when packages are compromised. Additionally he helps connect the team to the board of the PHP Foundation and assists in grant and external funding processes.</p>
+]]></content><link href="https://thephp.foundation/blog/2026/12/15/the-next-step-of-the-ecosystem-security-team/"/><id>https://thephp.foundation/blog/2026/12/15/the-next-step-of-the-ecosystem-security-team/</id><updated>Tue, 15 Dec 2026 00:00:00 +0000</updated></entry></feed>
