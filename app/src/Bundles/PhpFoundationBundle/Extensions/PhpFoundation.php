@@ -68,6 +68,11 @@ class PhpFoundation extends AbstractExtension
                     'image' => '/assets/sponsors/pixiv-inc.jpg',
                 ],
                 [
+                    'name' => 'black.com',
+                    'website' => 'https://black.com/',
+                    'image' => '/assets/sponsors/black-com.svg',
+                ],
+                [
                     'name' => 'Aternos GmbH',
                     'website' => 'https://aternos.gmbh/',
                     'image' => '/assets/sponsors/aternos-gmbh.png',
