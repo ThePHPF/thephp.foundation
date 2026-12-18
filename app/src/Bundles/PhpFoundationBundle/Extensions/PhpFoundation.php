@@ -113,6 +113,11 @@ class PhpFoundation extends AbstractExtension
                     'image' => '/assets/sponsors/chstudio.png',
                 ],
                 [
+                    'name' => 'TradersPost',
+                    'website' => 'https://traderspost.io/',
+                    'image' => '/assets/sponsors/traderspost.svg',
+                ],
+                [
                     'name' => 'TYPO3',
                     'website' => 'https://typo3.com/',
                     'image' => '/assets/sponsors/TYPO3-Logo-rgb.png',
