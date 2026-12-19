@@ -345,6 +345,22 @@ class Team
                 'mastodon' => 'https://phpc.social/@mbeccati',
                 'linkedin' => 'https://www.linkedin.com/in/beccati/',
             ],
+            'damien-seguy' => [
+                'name' => 'Damien Seguy',
+                'image' => 'https://avatars.githubusercontent.com/u/170418?v=4',
+                'job' => null,
+                'mastodon' => 'https://phpc.social/@dseguy',
+                'github' => 'https://github.com/dseguy',
+                'url' => 'https://www.exakat.io/',
+            ],
+            'jeanfrancois-lepine' => [
+                'name' => 'Jean-François Lépine',
+                'image' => 'https://avatars.githubusercontent.com/u/1076296?v=4',
+                'job' => null,
+                'twitter' => 'https://x.com/Halleck45',
+                'github' => 'https://github.com/Halleck45',
+                'url' => 'https://blog.lepine.pro/',
+            ],
             'the-php-foundation' => [
                 'name' => 'The PHP Foundation',
                 'image' => '/assets/icons/php_foundation.svg',
