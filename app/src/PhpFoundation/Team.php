@@ -20,7 +20,7 @@ class Team
             [
                 'title' => 'Core Developers',
                 'description' => 'The PHP Foundation contracts 13 full-time and part-time engineers to maintain and develop the PHP language and to support the PHP ecosystem.',
-                'members' => ['derick-rethans', 'gina-peter-banyard', 'ilija-tovilo', 'jakub-zelenka', 'mate-kocsis', 'arnaud-le-blanc', 'david-carlier', 'james-titcumb', 'saki-takamachi', 'shivam-mathur', 'joe-watkins', 'volker-dusch', 'alexandre-daubois', 'daniel-scherzer'],
+                'members' => ['derick-rethans', 'gina-peter-banyard', 'ilija-tovilo', 'jakub-zelenka', 'mate-kocsis', 'arnaud-le-blanc', 'david-carlier', 'james-titcumb', 'saki-takamachi', 'shivam-mathur', 'joe-watkins', 'volker-dusch', 'alexandre-daubois', 'daniel-scherzer', 'matteo-beccati'],
             ],
             [
                 'title' => 'Community',
@@ -217,7 +217,7 @@ class Team
             'volker-dusch' => [
                 'name' => 'Volker Dusch',
                 'image' => 'https://avatars.githubusercontent.com/u/247397?s=200&v=4',
-                'job' => 'Ecosystem AI Security Engineer in Residence',
+                'job' => 'Ecosystem Security Team',
                 'mastodon' => 'https://phpc.social/@edorian',
                 'github' => 'https://github.com/edorian',
                 'url' => 'https://de.linkedin.com/in/volker-dusch',
@@ -225,7 +225,7 @@ class Team
             'alexandre-daubois' => [
                 'name' => 'Alexandre Daubois',
                 'image' => 'https://avatars.githubusercontent.com/u/2144837?s=200&v=4',
-                'job' => 'Core Developer',
+                'job' => 'Ecosystem Security Team Engineer in Residence',
                 'github' => 'https://github.com/alexandre-daubois',
                 'linkedin' => 'https://www.linkedin.com/in/alexandre-daubois/',
                 'twitter' => 'https://x.com/alexdaubois',
@@ -332,10 +332,18 @@ class Team
             'daniel-scherzer' => [
                 'name' => 'Daniel Scherzer',
                 'image' => 'https://avatars.githubusercontent.com/u/179652704?v=4',
-                'job' => 'Core Developer',
+                'job' => 'Ecosystem Security Team',
                 'github' => 'https://github.com/DanielEScherzer',
                 'linkedin' => 'https://www.linkedin.com/in/daniel-e-scherzer/',
                 'url' => 'https://scherzer.dev/',
+            ],
+            'matteo-beccati' => [
+                'name' => 'Matteo Beccati',
+                'image' => 'https://avatars.githubusercontent.com/u/282388?v=4',
+                'job' => 'Ecosystem Security Team',
+                'github' => 'https://github.com/mbeccati',
+                'mastodon' => 'https://phpc.social/@mbeccati',
+                'linkedin' => 'https://www.linkedin.com/in/beccati/',
             ],
             'the-php-foundation' => [
                 'name' => 'The PHP Foundation',
