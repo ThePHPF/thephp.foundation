@@ -5,12 +5,14 @@ tags:
   - stories
 author:
   - Damien Seguy, Jean-François Lépine
-  - published_at: December 9th, 2026
+published_at: 
+  - December 20th, 2026
+
 ---
 # PHP 8.6 Is Out: Time to Brush Up on PHP, and Help Everyone Join PHP
 
 
-The PHP Foundation has published a first version of a new onboarding book, currently named *The PHP Book*, for people who are new to coding or new to PHP. It is released just after [PHP 8.6 was released on November 19, 2026](https://www.php.net/releases/8.6/), which is a good reason to revisit the language. Whether you have never written a line of it or have not opened a PHP project in years, a new release is a natural moment to check what you know.
+The PHP Foundation-supported Onboarding Initiative Special Interest Group, aka the Onboarding SIG, has published a first version of a new onboarding book, currently named *The PHP Book*, for people who are new to coding or new to PHP. It is released just after [PHP 8.6 was released on November 19, 2026](https://www.php.net/releases/8.6/), which is a good reason to revisit the language. Whether you have never written a line of it or have not opened a PHP project in years, a new release is a natural moment to check what you know.
 
 The book complements the PHP manual on [php.net](https://www.php.net/) rather than replacing it. The manual is the reference when you already know what you are looking for. The onboarding book starts earlier. It explains the ideas behind the code, walks through the steps in order, and gives you a path when you do not yet know which function to search for. It takes you on a significant reading journey, and it is available as a PDF and an EPUB, in English and experimentally in French.
 
@@ -29,7 +31,7 @@ This onboarding guide is a first version. It will evolve with PHP, the news, and
 
 The books were written by Damien Seguy and Jean-François Lépine, with the help of many reviewers, and you can join that team. Every correction, question, and example helps the next reader, whether you are new to programming or have been writing PHP for twenty years.
 
-Come and discuss them with us on the PHP community Discord: https://discord.phpc.chat/
+Come and discuss them with us on the PHP community Discord: https://discord.phpc.chat/ in the #phpf-onboarding channel.
 
 And remember: PHP delivers!
 
@@ -46,4 +48,4 @@ PHP Community Member
 + GitHub: https://github.com/Halleck45
 
 (c) Damien Seguy et Jean-François Lépine 
-Licence: CC BY 4.0 licensing,
+Licence: CC BY 4.0 licensing
