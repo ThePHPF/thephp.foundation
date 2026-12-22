@@ -5,7 +5,7 @@ tags:
   - stories
 author:
   - damien-seguy
-  - jean-francois-lepine
+  - jeanfrancois-lepine
 published_at: 22 December 2026
 
 ---
