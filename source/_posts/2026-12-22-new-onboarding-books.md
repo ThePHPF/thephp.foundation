@@ -6,13 +6,9 @@ tags:
 author:
   - damien-seguy
   - jean-francois-lepine
-published_at: 
-  - 22 December 2026
+published_at: 22 December 2026
 
 ---
-# PHP 8.6 Is Out: Time to Brush Up on PHP, and Help Everyone Join PHP
-
-
 The PHP Foundation-supported Onboarding Initiative Special Interest Group, aka the Onboarding SIG, has published the first version of the new onboarding book, at [php-books.net](https://php-books.net). It is named *The PHP Books*, for people who are new to coding or new to PHP. It is released just after [PHP 8.6 was released on November 19, 2026](https://www.php.net/releases/8.6/), which is a good reason to revisit the language. Whether you have never written a line of it or have not opened a PHP project in years, a new release is a natural moment to check what you know.
 
 The book complements the [PHP manual](https://www.php.net/manual/en/index.php), rather than replacing it. The manual is the reference when you already know what you are looking for. The onboarding book starts earlier. It explains the ideas behind the code, walks through the steps in order, and gives you a path when you do not yet know which function to search for. It takes you on a significant reading journey, and it is available as a PDF and an EPUB, in English and experimentally in French.
