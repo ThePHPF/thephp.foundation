@@ -4,9 +4,9 @@ layout: post
 tags:
   - stories
 author:
-  - Damien Seguy, Jean-François Lépine
+  - damien-seguy, jean-francois-lepine
 published_at: 
-  - December 20th, 2026
+  - 22 December 2026
 
 ---
 # PHP 8.6 Is Out: Time to Brush Up on PHP, and Help Everyone Join PHP
