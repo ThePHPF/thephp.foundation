@@ -34,15 +34,15 @@ And remember: PHP delivers!
 
 Damien Seguy
 PHP Community Member
-+ Mastodon: https://phpc.social/@dseguy
-+ Site: https://www.exakat.io/
-+ GitHub: https://github.com/dseguy
+- Mastodon: https://phpc.social/@dseguy
+- Site: https://www.exakat.io/
+- GitHub: https://github.com/dseguy
 
 Jean-Francois Lépine
 PHP Community Member
-+ X: https://x.com/Halleck45
-+ Site: https://blog.lepine.pro/
-+ GitHub: https://github.com/Halleck45
+- X: https://x.com/Halleck45
+- Site: https://blog.lepine.pro/
+- GitHub: https://github.com/Halleck45
 
 (c) Damien Seguy et Jean-François Lépine 
 Licence: CC BY 4.0 licensing
