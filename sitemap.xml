@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://thephp.foundation</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+    <url>
+    <loc>https://thephp.foundation/blog/2026/12/22/new-onboarding-books/</loc>
+    <lastmod>2026-12-22T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
   </url>
     <url>
     <loc>https://thephp.foundation/blog/2026/12/15/the-next-step-of-the-ecosystem-security-team/</loc>
@@ -632,55 +638,55 @@
   </url>
       <url>
     <loc>https://thephp.foundation/branding</loc>
-    <lastmod>2026-12-19T15:42:01+00:00</lastmod>
+    <lastmod>2026-12-22T18:01:17+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
     <url>
     <loc>https://thephp.foundation/code-of-conduct</loc>
-    <lastmod>2026-12-19T15:42:01+00:00</lastmod>
+    <lastmod>2026-12-22T18:01:17+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
     <url>
     <loc>https://thephp.foundation/contact</loc>
-    <lastmod>2026-12-19T15:42:01+00:00</lastmod>
+    <lastmod>2026-12-22T18:01:17+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
     <url>
     <loc>https://thephp.foundation/foundation</loc>
-    <lastmod>2026-12-19T15:42:01+00:00</lastmod>
+    <lastmod>2026-12-22T18:01:17+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
     <url>
     <loc>https://thephp.foundation/get-involved</loc>
-    <lastmod>2026-12-19T15:42:01+00:00</lastmod>
+    <lastmod>2026-12-22T18:01:17+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
     <url>
     <loc>https://thephp.foundation/governance</loc>
-    <lastmod>2026-12-19T15:42:01+00:00</lastmod>
+    <lastmod>2026-12-22T18:01:17+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
     <url>
     <loc>https://thephp.foundation/privacy-policy</loc>
-    <lastmod>2026-12-19T15:42:01+00:00</lastmod>
+    <lastmod>2026-12-22T18:01:17+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
     <url>
     <loc>https://thephp.foundation/sponsor</loc>
-    <lastmod>2026-12-19T15:42:01+00:00</lastmod>
+    <lastmod>2026-12-22T18:01:17+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
     <url>
     <loc>https://thephp.foundation/structure</loc>
-    <lastmod>2026-12-19T15:42:01+00:00</lastmod>
+    <lastmod>2026-12-22T18:01:17+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>

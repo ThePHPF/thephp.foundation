@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title><![CDATA[The PHP Foundation]]></title><description><![CDATA[Supporting, Advancing, and Developing the PHP Language]]></description><updated>2026-12-22T18:01:17+00:00</updated><entry><author><name>Damien Seguy</name><uri>https://www.exakat.io/</uri></author><author><name>Jean-François Lépine</name><uri>https://blog.lepine.pro/</uri></author><title type="html"><![CDATA[PHP 8.6 Is Out: Time to Brush Up on PHP, and Help Everyone Join PHP]]></title><content type="html"><![CDATA[<p>The PHP Foundation-supported Onboarding Initiative Special Interest Group, aka the Onboarding SIG, has published the first version of the new onboarding book, at <a href="https://php-books.net">php-books.net</a>. It is named <em>The PHP Books</em>, for people who are new to coding or new to PHP. It is released just after <a href="https://www.php.net/releases/8.6/">PHP 8.6 was released on November 19, 2026</a>, which is a good reason to revisit the language. Whether you have never written a line of it or have not opened a PHP project in years, a new release is a natural moment to check what you know.</p>
+
+<p>The book complements the <a href="https://www.php.net/manual/en/index.php">PHP manual</a>, rather than replacing it. The manual is the reference when you already know what you are looking for. The onboarding book starts earlier. It explains the ideas behind the code, walks through the steps in order, and gives you a path when you do not yet know which function to search for. It takes you on a significant reading journey, and it is available as a PDF and an EPUB, in English and experimentally in French.</p>
+
+<p>That book has four other chapters, depending on your take on this sacred monster we call PHP:</p>
+
+<ul>
+<li><strong><a href="https://php-books.net/beginner/">Learn to code with PHP</a></strong> for new comers who are entering the world of computer science by its most exciting place: the Internet.</li>
+<li><strong><a href="https://php-books.net/polyglot/">And Now, PHP</a></strong> for developers coming from another language, who want to see how PHP does what they already know.</li>
+<li><strong><a href="https://php-books.net/skeptic/">PHP in 2026, the Facts</a></strong> for those who want to assess the modern features of PHP, with evidence rather than opinions.</li>
+<li><strong><a href="https://php-books.net/engineering/">PHP: A Guide for the Decision Maker</a></strong> for engineering leads who are integrating PHP into their ecosystem alongside all the other technologies.</li>
+</ul>
+
+<p>All four are available on <a href="https://php-books.net">php-books.net</a>. Pick the entrance door that appeals you, or read them all: your choice.</p>
+
+<p>There is no single right way to read them. Start with the book that matches your situation, work through the examples in order, and keep the PHP manual open in another tab for the extra details. If a section makes you stop, note it and move on. Most readers will come back to the books when they need a refresher, which is the best use of a release like 8.6: a reason to review the basics and see what has changed.</p>
+
+<p>This onboarding guide is a first version. It will evolve with PHP, the news, and the community it serves. We want to hear directly from you how to make it clearer, more complete, or simply put, better. Tell us about a feature that would make PHP simpler to understand, and tell us where an explanation left you confused.</p>
+
+<p>The books were written by Damien Seguy and Jean-François Lépine, with the help of many reviewers, and you can join that team. Every correction, question, and example helps the next reader, whether you are new to programming or have been writing PHP for twenty years.</p>
+
+<p>Come and discuss them with us on the PHP community Discord: <a href="https://discord.phpc.chat/">https://discord.phpc.chat/</a> in the #phpf-onboarding channel.</p>
+
+<p>And remember: PHP delivers!</p>
+
+<p>Damien Seguy
+PHP Community Member</p>
+
+<ul>
+<li>Mastodon: https://phpc.social/@dseguy</li>
+<li>Site: https://www.exakat.io/</li>
+<li>GitHub: https://github.com/dseguy</li>
+</ul>
+
+<p>Jean-Francois Lépine
+PHP Community Member</p>
+
+<ul>
+<li>X: https://x.com/Halleck45</li>
+<li>Site: https://blog.lepine.pro/</li>
+<li>GitHub: https://github.com/Halleck45</li>
+</ul>
+
+<p>(c) Damien Seguy et Jean-François Lépine 
+Licence: CC BY 4.0 licensing</p>
+]]></content><link href="https://thephp.foundation/blog/2026/12/22/new-onboarding-books/"/><id>https://thephp.foundation/blog/2026/12/22/new-onboarding-books/</id><updated>Tue, 22 Dec 2026 00:00:00 +0000</updated></entry></feed>
