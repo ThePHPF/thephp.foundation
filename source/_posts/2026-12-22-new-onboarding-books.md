@@ -3,6 +3,7 @@ title: 'PHP 8.6 Is Out: Time to Brush Up on PHP, and Help Everyone Join PHP'
 layout: post
 tags:
   - stories
+  - sigs
 author:
   - damien-seguy
   - jeanfrancois-lepine
@@ -34,12 +35,14 @@ And remember: PHP delivers!
 
 Damien Seguy
 PHP Community Member
+
 - Mastodon: https://phpc.social/@dseguy
 - Site: https://www.exakat.io/
 - GitHub: https://github.com/dseguy
 
 Jean-Francois Lépine
 PHP Community Member
+
 - X: https://x.com/Halleck45
 - Site: https://blog.lepine.pro/
 - GitHub: https://github.com/Halleck45
