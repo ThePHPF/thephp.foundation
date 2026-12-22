@@ -29,7 +29,7 @@ This onboarding guide is a first version. It will evolve with PHP, the news, and
 
 The books were written by Damien Seguy and Jean-François Lépine, with the help of many reviewers, and you can join that team. Every correction, question, and example helps the next reader, whether you are new to programming or have been writing PHP for twenty years.
 
-Come and discuss them with us on the PHP community Discord: https://discord.phpc.chat/ in the #phpf-onboarding channel.
+Come and discuss them with us on the PHP community Discord: [https://discord.phpc.chat/](https://discord.phpc.chat/) in the #phpf-onboarding channel.
 
 And remember: PHP delivers!
 
